@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snap - Intro Section</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./index.css" />
+</head>
+
+<body>
+    <div class="overlay"></div>
+
+    <header>
+        <div class="header-inner">
+            <img src="./assets/images/logo.svg" alt="snap's logo" class="logo" />
+
+            <button class="menu-toggle-btn" aria-label="open menu">
+                <img src="./assets/images/icon-menu.svg" alt="open menu icon" class="open-menu" />
+            </button>
+
+            <nav>
+                <button class="menu-close-btn" aria-label="close menu">
+                    <img src="./assets/images/icon-close-menu.svg" alt="close menu icon" class="close-menu" />
+                </button>
+
+                <ul class="nav-links">
+                    <li class="nav-item">
+                        <button class="nav-link">Features <img src="./assets/images/icon-arrow-down.svg" alt=""
+                                class="arrow" /></button>
+                        <ul class="dropdown-list">
+                            <li class="dropdown-link"><a href="#" aria-label="todo-list"><img
+                                        src="./assets/images/icon-todo.svg" alt="" /> Todo List</a></li>
+                            <li class="dropdown-link"><a href="#"><img src="./assets/images/icon-calendar.svg" alt="" />
+                                    Calender</a></li>
+                            <li class="dropdown-link"><a href="#"><img src="./assets/images/icon-reminders.svg"
+                                        alt="" /> Reminders</a></li>
+                            <li class="dropdown-link"><a href="#"><img src="./assets/images/icon-planning.svg" alt="" />
+                                    Planning</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <button class="nav-link">Company <img src="./assets/images/icon-arrow-down.svg" alt=""
+                                class="arrow" /></button>
+                        <ul class="dropdown-list">
+                            <li class="dropdown-link"><a href="#">History</a></li>
+                            <li class="dropdown-link"><a href="#">Our Team</a></li>
+                            <li class="dropdown-link"><a href="#">Blog</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a href="#">Careers</a></li>
+                    <li class="nav-item"><a href="#">About</a></li>
+                </ul>
+            </nav>
+
+            <div class="registration">
+                <button>Login</button>
+                <button class="register-btn">Register</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="hero-image">
+            <picture>
+                <source media="(min-width: 768px)" srcset="./assets/images/image-hero-desktop.png" />
+                <img src="./assets/images/image-hero-mobile.png" alt="person working on laptop" />
+            </picture>
+        </div>
+
+        <div class="text-content">
+            <h1>Make remote work</h1>
+            <p>Get your team in sync, no matter your location. Streamline processes, create team rituals, and watch productivity soar.</p>
+            <button class="learn-more-btn">Learn More</button>
+
+            <div class="clients">
+                <img src="./assets/images/client-databiz.svg" alt="Databiz logo" />
+                <img src="./assets/images/client-audiophile.svg" alt="Audiophile logo" />
+                <img src="./assets/images/client-meet.svg" alt="Meet logo" />
+                <img src="./assets/images/client-maker.svg" alt="Maker logo" />
+            </div>
+        </div>
+    </main>
+
+    <footer class="attribution">
+        Challenge by <a href="https://crio.do" target="_blank" rel="noopener noreferrer">Crio.do</a>.
+        Coded by <a href="https://www.github.com/Nida566" target="_blank" rel="noopener noreferrer">Nida Khan</a>.
+    </footer>
+
+    <script src="./index.js"></script>
+</body>
+
+</html>
